@@ -1,0 +1,71 @@
+# ============================================================
+#  api_horse — .gitignore
+#  Projeto Lazarus / Free Pascal + Boss (Windows)
+# ============================================================
+
+# ------------------------------------
+# Executável e binário compilado
+# ------------------------------------
+api_horse
+api_horse.exe
+*.dll
+*.so
+*.dylib
+
+# ------------------------------------
+# Arquivos de recurso compilados
+# ------------------------------------
+*.res
+*.compiled
+
+# ------------------------------------
+# Lazarus — arquivos gerados / cache
+# ------------------------------------
+*.lps          # session da IDE (abas abertas, posição do cursor)
+backup/        # pasta de backup automático do Lazarus
+lib/           # unidades compiladas (.ppu, .o, .a)
+*.ppu
+*.o
+*.a
+*.or
+*.lfm.bak
+
+# ------------------------------------
+# Free Pascal — saída de compilação
+# ------------------------------------
+*.dcu
+*.dpu
+*.map
+*.dsk
+*.local
+
+# ------------------------------------
+# Boss (gerenciador de pacotes Pascal)
+# ------------------------------------
+modules/       # dependências instaladas pelo Boss (como node_modules)
+
+# ------------------------------------
+# Windows
+# ------------------------------------
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ------------------------------------
+# Editores / IDEs
+# ------------------------------------
+*.bak
+*.tmp
+*~
+.vscode/
+.idea/
+
+# ------------------------------------
+# Manter no repositório
+# ------------------------------------
+# api_horse.lpi     ← configuração do projeto (versionar)
+# api_horse.lpr     ← arquivo principal (versionar)
+# boss.json         ← dependências do Boss (versionar)
+# boss-lock.json    ← lock de versões do Boss (versionar)
+# src/              ← código-fonte (versionar)
