@@ -1,0 +1,12 @@
+{
+	"name": "api_horse",
+	"description": "",
+	"version": "1.0.0",
+	"homepage": "",
+	"mainsrc": "./src",
+	"projects": [],
+	"dependencies": {
+		"github.com/hashload/horse": "^3.2.0",
+		"github.com/hashload/horse-jwt": "^2.0.18"
+	}
+}
